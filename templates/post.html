@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Post Item - Back2You</title>
+</head>
+<body>
+    <h1>Post an Item</h1>
+    <form method="POST">
+        <input type="text" name="title" placeholder="Item name" required><br>
+        <textarea name="description" placeholder="Describe the item" required></textarea><br>
+        <select name="item_type">
+            <option value="lost">Lost</option>
+            <option value="found">Found</option>
+        </select><br>
+        <button type="submit">Post</button>
+    </form>
+    <a href="/dashboard">Back to Dashboard</a>
+</body>
+</html>

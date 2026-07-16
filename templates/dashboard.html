@@ -1,0 +1,31 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard - Back2You</title>
+</head>
+<body>
+    <h1>Back2You</h1>
+    <h2>Welcome, {{ session['user_name'] }}!</h2>
+
+    <nav>
+        <a href="/post">Post an item</a>
+        <a href="/logout">Logout</a>
+        <a href="/browse">Browse Listings</a>
+    </nav>
+    <h3>Your Posts:</h3>
+    {% if items %}
+       {% for item in items %}
+        <div>
+            <h4>{{ item.title }}</h4>
+            <p>{{ item.description }}</p>
+            <p>Type: {{ item.item_type }}</p>
+            <p>Posted by: {{ item.poster_name }}</p>
+        </div>
+        <hr>
+         {% endfor %}
+    {% else %}
+        <p>No items listed yet. Be the first to post!</p>
+    {% endif %}
+</body>
+</html>
